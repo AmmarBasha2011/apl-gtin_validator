@@ -1,0 +1,20 @@
+{
+  "name": "gtin_validator",
+  "package": "gtin-validator",
+  "version": "1.0.0",
+  "title": "مكتبة gtin_validator — مكتبة gtin للغة APL للغة APL",
+  "description": "مكتبة gtin للغة APL. كلمات عربية للغة APL تلف حزمة gtin.",
+  "entry": "gtin_validator_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gtin-validator"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gtin_validator"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gtin_validator"
+}
