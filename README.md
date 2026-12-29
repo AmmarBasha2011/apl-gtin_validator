@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة gtin_validator للغة APL
 
 مكتبة gtin للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gtin`.
